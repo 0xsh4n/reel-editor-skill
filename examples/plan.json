@@ -1,0 +1,25 @@
+{
+  "name": "My short film",
+  "fps": 30,
+  "aspect": "auto",
+  "width": 1920,
+  "height": 1080,
+  "framing": "fit",
+  "music": null,
+  "music_start": 0,
+  "music_volume": 0.65,
+  "clip_volume": 0.2,
+  "captions": [],
+  "grade": {
+    "exposure": 0,
+    "contrast": 1,
+    "saturation": 1,
+    "warmth": 0,
+    "sharpen": 0,
+    "denoise": 0
+  },
+  "cuts": [
+    {"file": "clip_01.mp4", "start": 0, "duration": 3},
+    {"file": "clip_02.mp4", "start": 1, "duration": 3, "grade": {"exposure": 0.1}}
+  ]
+}
